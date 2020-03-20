@@ -22,25 +22,25 @@ Sometimes it is better to download from the official site. Sometimes from your d
 
 ### Tools
 IDE
-* Android Studio: Java - Android
-* Arduino IDE: C/C++ subset - Arduino
-* CodeBlocks: C/C++
-* Eclipse: Java, C/C++, PHP etc
-* Lazarus: Pascal
-* Netbeans: Java, C/C++, PHP etc
-* Python Idle: Python
-* Qt Creator: C/C++ and Qt
-* Visual Studio Code: C/C++, C# etc
+* [Android Studio](https://developer.android.com/studio/install#linux): Java - Android
+* [Arduino IDE](https://www.arduino.cc/en/Main/Software): C/C++ subset - Arduino
+* [CodeBlocks](http://www.codeblocks.org/downloads): C/C++
+* [Eclipse](https://www.eclipse.org/downloads/): Java, C/C++, PHP etc
+* [Lazarus](https://www.lazarus-ide.org/index.php?page=downloads): Pascal
+* [Netbeans](https://netbeans.org/): Java, C/C++, PHP etc
+* [Python Idle](https://www.python.org/downloads/): Python
+* [Qt Creator](https://www.qt.io/download): C/C++ and Qt
+* [Visual Studio Code](https://code.visualstudio.com/): C/C++, C# etc
 
 Text Editors
-* Sublime
+* [Sublime](https://www.sublimetext.com/docs/3/linux_repositories.html)
 
 Other
-* Docker
-* DBeaver: Database
-* Git Cola: User interface for Git
-* Mysql Workbench: Mysql database
-* ~XAMPP~ - deprecated. Use Docker instead.
+* [Docker](Docker)
+* [DBeaver](https://dbeaver.io/download/): Database
+* [Git Cola](https://git-cola.github.io/downloads.html): User interface for Git
+* [Mysql Workbench](https://dev.mysql.com/downloads/workbench/): Mysql database
+* ~XAMPP~ - deprecated. Use [Docker](Docker) instead.
 
 ### Algorithms
 

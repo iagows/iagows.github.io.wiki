@@ -1,1 +1,1 @@
-Bem-vindo à minha wiki!
+Welcome to my wiki!

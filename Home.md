@@ -6,11 +6,11 @@ Always under construction.
 
 Linux
 * [Android](Android)
-* [Arch Linux](Arch_Linux)
+* Arch Linux
 * [Fedora](Fedora)
-* [Kali](Kali)
-* [Mint](Mint)
-* [openSUSE](openSUSE)
+* Kali
+* Mint
+* openSUSE
 * [Raspbian](Raspbian)
 
 [Windows](Windows)

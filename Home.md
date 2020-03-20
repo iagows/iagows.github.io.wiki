@@ -6,17 +6,17 @@ Always under construction.
 
 Linux
 * [Android](Android)
-* Arch Linux
-* Fedora
-* Kali
-* Mint
-* openSUSE
-* Raspbian
+* [Arch Linux](Arch_Linux)
+* [Fedora](Fedora)
+* [Kali](Kali)
+* [Mint](Mint)
+* [openSUSE](openSUSE)
+* [Raspbian](Raspbian)
 
-Windows
+[Windows](Windows)
 
 ## Programming
-I don't think that you need a tutorial of how to install. ;)
+I don't think that you need a tutorial of how to install apps. ;)
 
 Sometimes it is better to download from the official site. Sometimes from your distro repository (apt, dnf ...)
 
@@ -45,23 +45,21 @@ Other
 ### Algorithms
 
 #### Checksum
-CRC
+[CRC](CRC)
 
 #### Network
-TCP
+[TCP](TCP)
 
 ### Programming Languages
 ~ActionScript 3~ - deprecated
 
-~C# and XNA~ - deprecated
+~[C#](C_sharp) and XNA~ - deprecated
 
-C/C++
+[C/C++](Cpp) and [Qt](Qt)
 
-Qt
+[SDL2](SDL2)
 
-SDL2
-
-Java and JSF
+[Java](Java) and [JSF](JSF)
 
 JavaScript
 

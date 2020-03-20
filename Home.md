@@ -61,15 +61,15 @@ Other
 
 [Java](Java) and [JSF](JSF)
 
-JavaScript
+[JavaScript](JavaScript)
 
-Pascal
+[Pascal](Pascal)
 
-PHP
+[PHP](PHP)
 
-Python
+[Python](Python)
 
-Sql (Mysql, Oracle Sql, SQLite)
+[Sql](Sql) (Mysql, Oracle Sql, SQLite)
 
 ### Programming Languages Paradigms
 Functional
@@ -83,12 +83,12 @@ Event Orientation
 Object Orientation
 
 ### Markup
-HTML 5
+[HTML 5](HTML_5)
 
 Markdown
 
 ### Others
-CSS 3
+[CSS 3](CSS_3)
 
 ### Design Patterns
 Decorator
@@ -102,12 +102,12 @@ Model View Presenter, Model View Controller
 Singleton
 
 ## Hardware
-Arduino and Raspberry pi tips.
+[Arduino](Arduino) and Raspberry pi tips.
 
 ### Electronics
-Circuits
+[Circuits](Circuits)
 
-Components
+[Components](Components)
 
 Physics
 
@@ -129,7 +129,9 @@ Examples
 
 ## Writing
 
-### ePUB 3
+### ePUB
+
+[ePUB3](ePUB3)
 
 ### LaTeX
 
@@ -144,11 +146,11 @@ Formating
 Style
 
 #### Tools
-Overleaf: online editor
+[Overleaf](https://www.overleaf.com/): online editor
 
-Texmaker
+[Texmaker](https://www.xm1math.net/texmaker/)
 
-#### Publishers
-Cepe
+#### Publishers from Pernambuco - BR
+[Cepe](https://www.cepe.com.br/)
 
-Livro Rápido
+[Livro Rápido](https://livrorapido.com.br/)

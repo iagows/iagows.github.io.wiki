@@ -51,25 +51,21 @@ Other
 TCP
 
 ### Programming Languages
-~ActionScript 3~ - deprecated
 
-~[C#](C_sharp) and XNA~ - deprecated
-
-[C/C++](Cpp) and [Qt](Qt)
-
-[SDL2](SDL2)
-
-[Java](Java) and [JSF](JSF)
-
-[JavaScript](JavaScript)
-
-[Pascal](Pascal)
-
-[PHP](PHP)
-
-[Python](Python)
-
-[Sql](Sql) (Mysql, Oracle Sql, SQLite)
+* ~ActionScript 3~ - deprecated
+* C# and ~XNA~ - deprecated(XNA)
+* [C/C++](Cpp)
+    * [Qt](Qt)
+    * [SDL2](SDL2)
+* [Java](Java) and JSF
+* JavaScript
+* Pascal
+* [PHP](PHP)
+* Python
+* Sql
+    * Mysql
+    * Oracle Sql
+    * SQLite
 
 ### Programming Languages Paradigms
 Functional

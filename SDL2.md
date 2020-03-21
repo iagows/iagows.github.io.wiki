@@ -1,6 +1,6 @@
 ## About
 
-You must know C++ before coming here.
+You must know [C++](Cpp) before coming here.
 
 ## Qt - PRO file
 ```

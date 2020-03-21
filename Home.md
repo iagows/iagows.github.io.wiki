@@ -48,7 +48,7 @@ Other
 [CRC](CRC)
 
 #### Network
-[TCP](TCP)
+TCP
 
 ### Programming Languages
 ~ActionScript 3~ - deprecated

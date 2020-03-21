@@ -1,0 +1,25 @@
+## Voltage divider circuit
+
+![Voltade divider circuit](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Voltage_divider_circuit.png)
+
+![Voltage divider formula](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Voltage_divider_formula.png)
+
+## AC to DC
+
+![Diode Bridge Rectifier 1](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/The_Diode_Bridge_Rectifier1.gif)
+
+![Diode Bridge Rectifier 2](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/The_Diode_Bridge_Rectifier2.gif)
+
+![Diode Bridge Rectifier 3](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/The_Diode_Bridge_Rectifier3.gif)
+
+![Diode Bridge Rectifier 4](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/The_Diode_Bridge_Rectifier4.gif)
+
+### Capacitor
+
+#### 5 µF
+
+![5 nano farad](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/The_Diode_Bridge_Rectifier_5nf.jpg)
+
+#### 50 µF
+
+![50 nano farad](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/The_Diode_Bridge_Rectifier_50nf.jpg)

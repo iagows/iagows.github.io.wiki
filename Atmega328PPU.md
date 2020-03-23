@@ -1,14 +1,16 @@
 ## Appearance
 
-![Atmega328P-PU](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Atmega328p-pu-ci.png)
+<img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Atmega328p-pu-ci.png" alt="Atmega328P-PU" width="200"></img>
 
 ## Pins
 
-![Atmega328P-PU pins](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Atmega328p-pu-pins.jpg)
+<img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Atmega328p-pu-pins.jpg" alt="Atmega328P-PU pins" width="350"></img>
 
 ## Programming
 
-![Arduino as ISP](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Atmega328p_prog.png)
+![]()
+
+<img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Atmega328p_prog.png" alt="Arduino as ISP" width="600"></img>
 
 ### Using Arduino Uno as ISP
 

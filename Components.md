@@ -66,14 +66,19 @@ Connect the long leg to ground.
 
 ## Resistors
 
-### 3 lines
+### Axial lead
+### 3 bands
 
-### 4 lines
+### 4 bands
 
-### 5 lines
+### 5 bands
 
-## Potentiometer
+### Potentiometer
 
-### Rotational
+#### Rotational
 
-### Slide
+![potentiometer](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/PotentiometerRot.jpg)
+
+#### Slide
+
+## Sensors

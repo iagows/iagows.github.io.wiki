@@ -70,4 +70,4 @@ Compile and upload the code. In the first time you have to configure it. Open th
 ### Wiring
 <img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Bluetooth_wiring2.jpg" alt="Bluetooth wiring" width="800"></img>
 
-The signal from [Arduino](arduino) is 5V, but this module accepts 3.3V. [Dividing the voltage](Circuits#Voltage-divider-circuit)
+The signal from [Arduino](arduino) is 5V, but this module accepts 3.3V. [Dividing the voltage](Circuits#voltage-divider-circuit)

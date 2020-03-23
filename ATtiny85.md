@@ -1,16 +1,18 @@
 ## Appearance
 
-![ATtiny85](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Attiny85_ci.jpg)
+<img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Attiny85_ci.jpg" width="200" alt="ATtiny85"></img>
 
 ## Pins
 
-![ATtiny85 Pins](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Attiny85_pins.jpg)
+<img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Attiny85_pins.jpg" width="350" alt="ATtiny85 Pins"></img>
 
 ## Programming
 
 ### Using Arduino Uno as ISP
 
-![Arduino Uno as ISP](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Attiny85_prog.png)
+<img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Attiny85_prog.png" width="600" alt="Arduino Uno as ISP"></img>
+
+![]()
 
 #### Parts
 

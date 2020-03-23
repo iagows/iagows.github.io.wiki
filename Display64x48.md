@@ -154,6 +154,6 @@ In Adafruit_SSD1306.h, change _SSD1306_COMSCANINC_ to 0xC8 and _SSD1306_COMSCAND
 
 ## References
 
-[http://www.esp8266learning.com/wemos-oled-shield-example.php](Wemos - about)
+[Wemos - about](http://www.esp8266learning.com/wemos-oled-shield-example.php)
 
-[https://wiki.wemos.cc/products:retired:oled_shield_v1.1.0](Wemos - source)
+[Wemos - source](https://wiki.wemos.cc/products:retired:oled_shield_v1.1.0)

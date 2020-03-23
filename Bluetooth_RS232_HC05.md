@@ -19,7 +19,7 @@ The blue  [resistor](Components#resistors) is 100Ω and the other is 200Ω
 
 Sometimes there's no "key" pin, so do it like this:
 
-<img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Hc05key.png" alt="Hc05 key" width"500"></img>
+<img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Hc05key.png" alt="Hc05 key" width="500"></img>
 
 ## Code
 

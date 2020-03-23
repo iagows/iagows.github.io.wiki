@@ -66,19 +66,31 @@ Connect the long leg to ground.
 
 ## Resistors
 
-### Axial lead
-### 3 bands
+### Usages
 
-### 4 bands
+#### Pulldown
 
-### 5 bands
+#### Pullup
 
-### Potentiometer
+### Types
+#### Axial lead
 
-#### Rotational
+##### How to read bands
+
+###### 3 bands
+
+###### 4 bands
+
+###### 5 bands
+
+#### Potentiometer
+
+##### Rotational
 
 ![potentiometer](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/PotentiometerRot.jpg)
 
-#### Slide
+##### Slide
 
 ## Sensors
+
+### Light

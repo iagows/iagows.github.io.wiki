@@ -1,8 +1,7 @@
 ## About
 
-![Display 64 x 48](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/64x48a.jpg)
-
-![Display 64 x 48](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/64x48b.jpg)
+<img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/64x48a.jpg" alt="Display 64 x 48" width="200"></img>
+<img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/64x48b.jpg" alt="Display 64 x 48" width="200"></img>
 
 * Screen Size: 64×48 pixels (0.66” Across)
 * Operating Voltage: 3.3V

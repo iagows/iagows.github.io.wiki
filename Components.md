@@ -94,3 +94,75 @@ Connect the long leg to ground.
 ## Sensors
 
 ### Light
+
+Remember to use a [pulldown](#pulldown) resistor
+
+TODO: create an example
+
+``` cpp
+const int photo = A0;
+ const int led = 3;
+ 
+ void setup() {
+   pinMode(photo, INPUT);
+   pinMode(led, OUTPUT);
+   Serial.begin(9600);
+ }
+ 
+ void loop() {
+   int in = analogRead(photo);
+   Serial.println(in);
+   in = map(in, 0, 1023, 0, 255);
+   analogWrite(led, 255-in);
+ }
+```
+
+### Sound
+
+### Temperature
+
+### Temperature and humidity
+
+#### DHT11
+
+Lib: Grove_Temperature_And_Humidity_Sensor
+
+* pin 1 = vcc
+* pin 2 = data (use pullup 10k resistor)
+* pin 3 = not used
+* pin 4 = ground
+
+``` cpp
+#include <DHT.h>
+#define DHTTYPE DHT11   // DHT 11
+const int DHTPIN = 26;
+DHT dht(DHTPIN, DHTTYPE);
+byte temperature;
+byte humidity;
+ 
+void setup() {
+  pinMode(DHTPIN, INPUT);
+  Serial.begin(9600);
+  dht.begin();
+}
+ 
+void loop() {
+  float h = dht.readHumidity();
+  float t = dht.readTemperature();
+ 
+  // check if returns are valid, if they are NaN (not a number) then something went wrong!
+  if (isnan(t) || isnan(h))
+  {
+    Serial.println("Failed to read from DHT");
+  }
+  else
+  {
+    Serial.print("Humidity: ");
+    Serial.print(h);
+    Serial.print(" %\t");
+    Serial.print("Temperature: ");
+    Serial.print(t);
+    Serial.println(" *C");
+  }
+}
+```

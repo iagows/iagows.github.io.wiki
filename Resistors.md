@@ -26,3 +26,9 @@
 ![slide potentiometer](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/PotentiometerSlide1.jpg)
 
 ![slide potentiometer](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/PotentiometerSlide2.jpg)
+
+| Leg | connect to |
+|-----|------------|
+| 1   | ground     |
+| 2   | output     |
+| 3   | input      |

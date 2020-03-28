@@ -64,38 +64,13 @@ Connect the long leg to ground.
 * Max. Forward voltage: 1.5V.
 * Max. Forward current: 100mA.
 
-## Resistors
-
-### Usages
-
-#### Pulldown
-
-#### Pullup
-
-### Types
-#### Axial lead
-
-##### How to read bands
-
-###### 3 bands
-
-###### 4 bands
-
-###### 5 bands
-
-#### Potentiometer
-
-##### Rotational
-
-![potentiometer](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/PotentiometerRot.jpg)
-
-##### Slide
+## [Resistors]
 
 ## Sensors
 
 ### Light
 
-Remember to use a [pulldown](#pulldown) resistor
+Remember to use a [pulldown](Resistors#pulldown) resistor
 
 TODO: create an example
 

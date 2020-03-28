@@ -64,7 +64,7 @@ Connect the long leg to ground.
 * Max. Forward voltage: 1.5V.
 * Max. Forward current: 100mA.
 
-## [Resistors]
+## [Resistors](Resistors)
 
 ## Sensors
 

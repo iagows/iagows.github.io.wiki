@@ -22,3 +22,7 @@
 ![potentiometer](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/PotentiometerRot.jpg)
 
 #### Slide
+
+![slide potentiometer](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/PotentiometerSlide1.jpg)
+
+![slide potentiometer](https://github.com/iagows/iagows.github.io/blob/master/img/wiki/PotentiometerSlide2.jpg)

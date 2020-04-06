@@ -6,7 +6,7 @@ If ![quad1], then ![quad2].
 
 ### Binomial Theorem
 
-![binomial1] com ![binomial2]
+![binomial1] with ![binomial2]
 
 ### Product of Vectors
 

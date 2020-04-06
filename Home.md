@@ -101,11 +101,10 @@ Singleton
 [Arduino](Arduino) and Raspberry pi tips.
 
 ### Electronics
-[Circuits](Circuits)
 
-[Components](Components)
-
-Physics
+[Physics](Physics)
+* [Circuits](Circuits)
+  * [Components](Components)
 
 ## Cientific Research
 Computer Architecture

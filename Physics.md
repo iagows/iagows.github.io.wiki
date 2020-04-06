@@ -2,7 +2,7 @@
 
 ### Quadratic Formula
 
-If ![quad1], then ![quad2]
+If ![quad1], then ![quad2].
 
 ## Mechanical Physics
 

@@ -12,8 +12,6 @@
 
 <img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Attiny85_prog.png" width="600" alt="Arduino Uno as ISP"></img>
 
-![]()
-
 #### Parts
 
 * Arduino Uno

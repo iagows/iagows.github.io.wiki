@@ -8,8 +8,6 @@
 
 ## Programming
 
-![]()
-
 <img src="https://github.com/iagows/iagows.github.io/blob/master/img/wiki/Atmega328p_prog.png" alt="Arduino as ISP" width="600"></img>
 
 ### Using Arduino Uno as ISP
